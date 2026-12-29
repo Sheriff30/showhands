@@ -2,7 +2,7 @@
 
 Live polls for a room. Put a question on the screen; people answer from their phones and the hands go up as you watch.
 
-**Live:** https://LIVE
+**Live:** https://showhands-nine.vercel.app
 
 ## What it does
 
