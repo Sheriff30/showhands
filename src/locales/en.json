@@ -1,0 +1,182 @@
+{
+  "app": {
+    "name": "Showhands",
+    "skip": "Skip to content",
+    "toLight": "Use the light theme",
+    "toDark": "Use the dark theme"
+  },
+  "common": {
+    "close": "Close",
+    "cancel": "Cancel",
+    "retry": "Try again",
+    "notification": "Notification",
+    "page": "Page {page}",
+    "nextPage": "Next page",
+    "previousPage": "Previous page",
+    "failed": "That didn’t go through. Check your connection and try again.",
+    "loadFailed": "We couldn’t load this."
+  },
+  "nav": {
+    "main": "Main menu",
+    "open": "Open the menu",
+    "settings": "Settings",
+    "polls": "Polls"
+  },
+  "account": {
+    "open": "{name}’s account",
+    "signOut": "Sign out",
+    "guest": "Guest",
+    "leaveDemo": "Leave the demo"
+  },
+  "landing": {
+    "title": "Everyone gets a hand",
+    "text": "Put a question on the screen. The room answers from their phones, and the hands go up as you watch.",
+    "try": "Ask a room now",
+    "ask": {
+      "title": "The answer grows in front of them",
+      "text": "No app to install, no account to make. A code, a tap, and one more hand.",
+      "question": "What should we fix first?",
+      "a": "The search",
+      "b": "The checkout",
+      "c": "The emails"
+    },
+    "kinds": {
+      "choice": "Two to six answers, one or several each. Good for deciding.",
+      "scale": "A number and an average. Good for finding out how things really are.",
+      "words": "Everyone types, and what is said most grows biggest. Good for starting."
+    },
+    "join": "Is there a code on the screen?"
+  },
+  "auth": {
+    "name": "Your name",
+    "email": "Email",
+    "password": "Password",
+    "badEmail": "Enter a valid email address.",
+    "noPassword": "Enter your password.",
+    "noName": "Enter a name.",
+    "shortPassword": "Use at least {count} characters.",
+    "login": {
+      "title": "Sign in",
+      "text": "Welcome back. Sign in to continue.",
+      "submit": "Sign in",
+      "forgot": "Forgot your password?",
+      "new": "New here?",
+      "invalid": "The email or password is incorrect.",
+      "failed": "We couldn’t sign you in. Check your connection and try again."
+    },
+    "signUp": {
+      "title": "Create an account",
+      "text": "It takes a minute.",
+      "submit": "Create the account",
+      "have": "Already have an account?",
+      "confirm": "Check {email} for a link to confirm your account, then sign in.",
+      "weak": "That password is too easy to guess. Try a longer one.",
+      "failed": "We couldn’t create your account. Check your connection and try again."
+    },
+    "forgot": {
+      "title": "Reset your password",
+      "text": "Enter your email and we’ll send you a link to choose a new one.",
+      "submit": "Send the link",
+      "sent": "If there is an account for {email}, a link is on its way.",
+      "failed": "We couldn’t send the link. Check your connection and try again.",
+      "back": "Back to signing in"
+    },
+    "reset": {
+      "title": "Choose a new password",
+      "password": "New password",
+      "submit": "Save the password",
+      "failed": "This link has expired or was already used. Ask for a new one.",
+      "again": "Send a new link"
+    }
+  },
+  "settings": {
+    "text": "How the app looks and reads.",
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "language": "Language"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "It may have moved, or the address has a typo.",
+    "home": "Go home"
+  },
+  "demo": {
+    "title": "Demo",
+    "open": "Try the demo, no account needed",
+    "banner": "This is a demo only you can see.",
+    "loading": "Setting up your demo…",
+    "failed": "The demo couldn’t start",
+    "failedText": "Check your connection and try again."
+  },
+  "polls": {
+    "text": "Ask something, put it on the screen, watch the hands.",
+    "add": "Ask something",
+    "people": "Nobody has answered yet | {count} person answered | {count} people answered",
+    "closed": "closed",
+    "show": "Show it",
+    "emptyTitle": "Nothing asked yet",
+    "emptyText": "Ask your first question. People answer from their phones, without an account."
+  },
+  "ask": {
+    "kind": "What kind of question",
+    "kinds": {
+      "choice": "Pick one",
+      "scale": "One to five",
+      "words": "In a word"
+    },
+    "about": {
+      "choice": "Two to six answers to choose from.",
+      "scale": "How much, from one to five.",
+      "words": "Up to three words each. The most said grows biggest."
+    },
+    "question": "Your question",
+    "noQuestion": "Write a question.",
+    "options": "The answers",
+    "option": "Answer {n}",
+    "remove": "Remove answer {n}",
+    "more": "Another answer",
+    "noOptions": "Write at least two answers.",
+    "many": "People can pick more than one",
+    "submit": "Ask it"
+  },
+  "results": {
+    "hands": "no hands | {count} hand | {count} hands",
+    "nobody": "Waiting for the first word…",
+    "average": "On average"
+  },
+  "poll": {
+    "goneTitle": "No such poll",
+    "join": "Answer at",
+    "qr": "A QR code that opens the poll",
+    "expand": "Full screen",
+    "close": "Close",
+    "reopen": "Open again",
+    "closed": "Closed",
+    "clear": "Start over",
+    "clearAsk": "Start over?",
+    "clearText": "Every answer so far is deleted.",
+    "clearDo": "Start over",
+    "remove": "Delete the poll",
+    "removeAsk": "Delete this poll?",
+    "removeText": "The question and its answers are deleted.",
+    "removeDo": "Delete"
+  },
+  "vote": {
+    "send": "Raise my hand",
+    "word": "Word {n}",
+    "least": "Not at all",
+    "most": "Completely",
+    "nobody": "Nobody sees who answered what.",
+    "thanks": "Your hand is up",
+    "closed": "This poll is closed",
+    "change": "Change my answer",
+    "goneTitle": "No poll with that code",
+    "goneText": "Look at the screen again: it is five letters and numbers."
+  },
+  "code": {
+    "label": "Poll code",
+    "join": "Join",
+    "shape": "Five letters or numbers"
+  }
+}
