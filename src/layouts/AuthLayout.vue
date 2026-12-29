@@ -3,6 +3,7 @@ import { RouterLink, RouterView } from 'vue-router';
 
 import AppLogo from '@/components/shared/AppLogo.vue';
 import LanguageToggle from '@/components/shared/LanguageToggle.vue';
+import MadeBy from '@/components/shared/MadeBy.vue';
 import ThemeToggle from '@/components/shared/ThemeToggle.vue';
 </script>
 
@@ -18,5 +19,6 @@ import ThemeToggle from '@/components/shared/ThemeToggle.vue';
     <main class="mx-auto flex w-full max-w-sm grow flex-col justify-center px-4 py-10">
       <RouterView />
     </main>
+    <MadeBy />
   </div>
 </template>

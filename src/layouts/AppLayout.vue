@@ -7,6 +7,7 @@ import AccountMenu from '@/components/shared/AccountMenu.vue';
 import AppLogo from '@/components/shared/AppLogo.vue';
 import GuestBanner from '@/components/shared/GuestBanner.vue';
 import LanguageToggle from '@/components/shared/LanguageToggle.vue';
+import MadeBy from '@/components/shared/MadeBy.vue';
 import ThemeToggle from '@/components/shared/ThemeToggle.vue';
 
 const LINKS = [
@@ -56,8 +57,10 @@ const { t } = useI18n();
       </div>
     </header>
     <GuestBanner />
-    <main id="main" tabindex="-1" class="mx-auto w-full max-w-6xl grow px-4 py-8 outline-none max-md:pb-24 md:px-8">
+    <main id="main" tabindex="-1" class="mx-auto w-full max-w-6xl grow px-4 py-8 outline-none md:px-8">
       <RouterView />
     </main>
+    <!-- Clear of the menu under the thumb. -->
+    <MadeBy class="max-md:pb-20" />
   </div>
 </template>
